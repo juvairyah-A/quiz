@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive JavaScript Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- START SCREEN -->
+    <div class="quiz-container" id="start-screen">
+        <h1>Are You Ready For The Quiz?</h1>
+        <p>Test your  knowledge</p>
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div class="quiz-container hidden" id="quiz-screen">
+
+        <div id="progress"></div>
+
+        <div id="question-container">
+            <h2 id="question"></h2>
+            <div id="options"></div>
+        </div>
+
+        <button id="next-btn" disabled>Next</button>
+
+        <!-- RESULT SCREEN -->
+        <div id="result" class="hidden">
+            <h2>Your Score</h2>
+            <p id="score"></p>
+            <button onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
